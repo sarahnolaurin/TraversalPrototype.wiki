@@ -29,9 +29,9 @@ _Exploration vs Linearity_
 
 ### Reflection on the result of the playtest:
 
-What did you learn?
+_What did you learn?_
 - I learned that my cube boost was definitely not as intuitive as I thought it was going to be. The sound feedback may need to be tweaked with some more as well.
 - I learned that the goal would need to be compelling enough in order to have the player repeat this exploration process again, unless they had collectibles to collect everywhere around the area. On the other hand, I learned that a more linear approach where they can enjoy chaining multiple boosts in a succession to reach their goal would maybe keep them even more engaged. 
 
-If you were to continue working on the prototype, what changes would you make?
-- 
+_If you were to continue working on the prototype, what changes would you make?_
+- ...
