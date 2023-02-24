@@ -19,12 +19,19 @@ _Likes/Dislikes/Comments_
 - Someone suggested to have the goal be a different color than the rest of the blocks that we could jump on, saying that it would help make the goal a little more intuitive to go through.
 - A few people said that it's pretty nice that the boost are external and that you need to get to one yourself. They felt good about getting it. One of them added that it's nice that you didn't need a sprint (Shift) button to hold the entire way through unless you had timed jumping like in a speedrunning game.
 - Everyone thought that going from one place to another with elements from my prototype where you can experiment can definitely keep things engaging for them.
+
+_Exploration vs Linearity_
 - At least half of the people suggested that if this was a more linear action game this can definitively be even more engaging by trying to chain multiple boosts together, and get the player to try to figure out which way they need to go based on the level design, rather than this open exploring game with an end goal. One of them said that the exploration seemed to hurt the design.
   - Some suggestions included: 
     - Having a spike wall follow you so that you need to keep moving forward like an endless runner and maybe forcing you to reach challenging places to get ahead if you're falling behind. 
     - Turning the game into a speedrunning type of game where you need to make the player chain multiple boosts and then look in the right direction as they are boosting to start moving in the right direction at the right time, almost like a rhythm type of fashion. The third person perspective makes it interesting for this type of game. 
-  - It sounds like the goal would need to be compelling enough in order to have the player repeat this exploration process again, or have a more linear approach where they can enjoy chaining multiple boosts in a succession to reach their goal.
 
 
+### Reflection on the result of the playtest:
 
+What did you learn?
+- I learned that my cube boost was definitely not as intuitive as I thought it was going to be. The sound feedback may need to be tweaked with some more as well.
+- I learned that the goal would need to be compelling enough in order to have the player repeat this exploration process again, unless they had collectibles to collect everywhere around the area. On the other hand, I learned that a more linear approach where they can enjoy chaining multiple boosts in a succession to reach their goal would maybe keep them even more engaged. 
 
+If you were to continue working on the prototype, what changes would you make?
+- 
