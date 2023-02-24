@@ -31,7 +31,11 @@ _Exploration vs Linearity_
 
 _What did you learn?_
 - I learned that my cube boost was definitely not as intuitive as I thought it was going to be. The sound feedback may need to be tweaked with some more as well.
-- I learned that the goal would need to be compelling enough in order to have the player repeat this exploration process again, unless they had collectibles to collect everywhere around the area. On the other hand, I learned that a more linear approach where they can enjoy chaining multiple boosts in a succession to reach their goal would maybe keep them even more engaged. 
+- I learned that the goal of the game would need to be compelling enough in order to have the player repeat this exploration process again, unless they had collectibles to collect everywhere around the area. On the other hand, I learned that a more linear approach where they can enjoy chaining multiple boosts in a succession to reach their goal would maybe keep them even more engaged. 
 
 _If you were to continue working on the prototype, what changes would you make?_
-- ...
+- I would add more dynamic movement control such as jumping at different intensities, slide jumping, somersaulting and chaining jumps to get a triple jump. I was unable to get a dash as a controlled movement for the player properly working unfortunately for the prototype but maybe with more time and help I will be able to make it.
+- Make it a linear experience like some of the playtesters suggested it, and thus a more dynamic and rhythmic experience where players can time movements and chain them to external movement modifiers to get extra speed to reach the end goal.
+- Adding a new boost to have an automatic jumping mechanic once the player touches it.
+- Making the goal post a different color to make it clearer.
+- Either change the cube’s speed-boost to be greater, and/or change it to a more similar shape to the sphere boost. I will definitely need to modify it in some way.
